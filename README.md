@@ -1,16 +1,21 @@
-## Hi there 👋
+# Deep Tecnologia
 
-<!--
-**deeptecnologia1/deeptecnologia1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Infraestrutura de TI e segurança da informação para empresas.
 
-Here are some ideas to get you started:
+## Serviços
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Firewall e segurança de rede · Servidores e virtualização · Monitoramento 24/7 · Backup e recuperação · E-mail corporativo e hospedagem · Suporte e gestão remota
+
+## Contato
+
+Site: https://deeptecnologia.com.br
+
+E-mail: suporte@deeptecnologia.com.br
+
+Local: Jaraguá do Sul, SC, Brasil
+
+## Patrici Dorow, Cofundador e CTO
+
+LinkedIn: https://linkedin.com/in/patricidorow
+
+Instagram: https://instagram.com/patricidorow
